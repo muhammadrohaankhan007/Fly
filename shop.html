@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fly - Shop</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="./assets/images/logo.svg" width="102" height="48" alt="fly logo">
+      </a>
+      <nav class="navbar" data-navbar>
+        <div class="navbar-top">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/logo.svg" width="102" height="48" alt="fly logo">
+          </a>
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+        </div>
+        <ul class="navbar-list">
+          <li class="navbar-item"><a href="index.html" class="navbar-link" data-nav-link>Home</a></li>
+          <li class="navbar-item"><a href="services.html" class="navbar-link" data-nav-link>Services</a></li>
+          <li class="navbar-item"><a href="news.html" class="navbar-link" data-nav-link>News</a></li>
+          <li class="navbar-item"><a href="shop.html" class="navbar-link" data-nav-link>Shop</a></li>
+          <li class="navbar-item"><a href="contact.html" class="navbar-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-action">
+        <button class="header-action-btn" aria-label="search"><ion-icon name="search-outline"></ion-icon></button>
+        <button class="header-action-btn" aria-label="cart"><ion-icon name="cart-outline"></ion-icon></button>
+        <button class="header-action-btn nav-open-btn" aria-label="menu" data-nav-toggler><ion-icon name="menu-outline"></ion-icon></button>
+      </div>
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <article>
+
+      <!-- HERO -->
+      <section class="section hero" aria-label="shop">
+        <div class="container">
+          <p class="hero-subtitle">Fly Shop</p>
+          <h1 class="h1 hero-title">Travel Essentials & Exclusive Deals</h1>
+          <div class="btn-wrapper">
+            <a href="#" class="btn btn-primary">Shop Now</a>
+          </div>
+          <img src="./assets/images/shop-banner.png" width="1474" height="426" alt="shop banner" class="abs-img">
+        </div>
+      </section>
+
+            <!-- Search Modal -->
+<div class="modal" id="searchModal">
+  <div class="modal-content">
+    <button class="modal-close" data-close>&times;</button>
+    <h2>Search Flights</h2>
+    <input type="text" placeholder="Search for flights, destinations..." />
+    <button class="btn btn-primary">Search</button>
+  </div>
+</div>
+
+<!-- Cart Modal -->
+<div class="modal" id="cartModal">
+  <div class="modal-content">
+    <button class="modal-close" data-close>&times;</button>
+    <h2>Your Cart</h2>
+    <p>No items in the cart yet.</p>
+    <button class="btn btn-primary">Proceed to Checkout</button>
+  </div>
+</div>
+
+      <!-- PRODUCTS -->
+      <section class="section shop" aria-label="products">
+        <div class="container">
+          <ul class="grid-list">
+
+            <li>
+              <div class="product-card">
+                <img src="./assets/images/flight.png" width="360" height="200" alt="flight ticket">
+                <h3 class="h3"><a href="#" class="card-title">Flight Ticket - New York to Dubai</a></h3>
+                <p class="section-text">Economy class ticket with flexible dates and free cancellation option.</p>
+                <span class="price">$550</span>
+                <a href="#" class="btn btn-secondary">Buy Now</a>
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+                <img src="./assets/images/lagguge.png" width="360" height="200" alt="luggage bag">
+                <h3 class="h3"><a href="#" class="card-title">Premium Luggage Bag</a></h3>
+                <p class="section-text">Durable 28-inch luggage with TSA lock and 360-degree wheels.</p>
+                <span class="price">$120</span>
+                <a href="#" class="btn btn-secondary">Buy Now</a>
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+                <img src="./assets/images/pillow.png" width="360" height="200" alt="travel pillow">
+                <h3 class="h3"><a href="#" class="card-title">Comfort Travel Pillow</a></h3>
+                <p class="section-text">Memory foam pillow for ultimate comfort on long flights.</p>
+                <span class="price">$35</span>
+                <a href="#" class="btn btn-secondary">Buy Now</a>
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+                <img src="./assets/images/noise.png" width="360" height="200" alt="noise cancelling headphones">
+                <h3 class="h3"><a href="#" class="card-title">Noise-Cancelling Headphones</a></h3>
+                <p class="section-text">Premium over-ear headphones to enjoy music and silence on the go.</p>
+                <span class="price">$200</span>
+                <a href="#" class="btn btn-secondary">Buy Now</a>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" style="background-image: url('./assets/images/footer-bg.png')">
+    <div class="container">
+      <div class="footer-top section grid-list">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/logo.svg" width="102" height="48" alt="fly logo">
+          </a>
+          <p class="footer-text">Private jet charters save your time and give you comfort.</p>
+        </div>
+        <ul class="footer-list">
+          <li><p class="footer-list-title">Explore</p></li>
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+          <li><a href="news.html" class="footer-link">News</a></li>
+          <li><a href="shop.html" class="footer-link">Shop</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+        <ul class="footer-list">
+          <li><p class="footer-list-title">Contact</p></li>
+          <li class="footer-list-item"><ion-icon name="call"></ion-icon><a href="tel:+0123456780" class="footer-link">+01 (2345) - 6780</a></li>
+          <li class="footer-list-item"><ion-icon name="mail"></ion-icon><a href="mailto:fly@info.com" class="footer-link">fly@info.com</a></li>
+          <li class="footer-list-item"><ion-icon name="location"></ion-icon><address class="address">30 Broklyn Golden Street, New York</address></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">Copyright 2022 by codewithsadee.</p>
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-pinterest"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="arrow-up-outline"></ion-icon>
+  </a>
+
+
+  <a href="https://wa.me/923001234567" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+  <ion-icon name="logo-whatsapp"></ion-icon>
+</a>
+
+  <script src="./assets/js/script.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
